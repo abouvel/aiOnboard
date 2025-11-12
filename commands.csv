@@ -1,0 +1,121 @@
+command,label
+show menu,MENU
+open menu,MENU
+display menu,MENU
+bring up menu,MENU
+access menu,MENU
+show vitals menu,MENU
+open vitals display,MENU
+display vitals screen,MENU
+vitals menu please,MENU
+bring up vitals,MENU
+show navigation menu,MENU
+open navigation screen,MENU
+display navigation interface,MENU
+navigation menu,MENU
+access navigation display,MENU
+show waypoint menu,MENU
+open waypoint list,MENU
+display waypoint screen,MENU
+waypoint menu,MENU
+bring up waypoints,MENU
+show oxygen menu,MENU
+open oxygen display,MENU
+display oxygen screen,MENU
+oxygen levels menu,MENU
+access oxygen interface,MENU
+show task list,MENU
+open task menu,MENU
+display procedures menu,MENU
+task list please,MENU
+bring up tasks,MENU
+show system menu,MENU
+open system display,MENU
+display system screen,MENU
+system interface,MENU
+access system menu,MENU
+show warning screen,MENU
+open alerts display,MENU
+display warnings menu,MENU
+warning interface,MENU
+alerts menu,MENU
+check vitals,STATUS
+show vitals,STATUS
+what are my vitals,STATUS
+display vital signs,STATUS
+vitals status,STATUS
+check oxygen,STATUS
+show oxygen levels,STATUS
+what is my oxygen,STATUS
+oxygen status,STATUS
+display oxygen,STATUS
+check heart rate,STATUS
+show heart rate,STATUS
+what is my heart rate,STATUS
+heart rate status,STATUS
+display heartbeat,STATUS
+check warnings,STATUS
+show warnings,STATUS
+any warnings,STATUS
+warning status,STATUS
+display alerts,STATUS
+check battery,STATUS
+show battery level,STATUS
+battery status,STATUS
+what is battery,STATUS
+display power,STATUS
+check suit pressure,STATUS
+show pressure,STATUS
+suit pressure status,STATUS
+what is pressure,STATUS
+display suit status,STATUS
+check temperature,STATUS
+show temperature,STATUS
+temperature status,STATUS
+what is temperature,STATUS
+display temp,STATUS
+system status,STATUS
+overall status,STATUS
+check everything,STATUS
+full status report,STATUS
+show all status,STATUS
+navigate to waypoint,NAVIGATION
+go to waypoint,NAVIGATION
+route to waypoint,NAVIGATION
+take me to waypoint,NAVIGATION
+waypoint navigation,NAVIGATION
+navigate to coordinates,NAVIGATION
+go to coordinates,NAVIGATION
+route to coordinates,NAVIGATION
+coordinates navigation,NAVIGATION
+take me to coordinates,NAVIGATION
+navigate to location,NAVIGATION
+go to location,NAVIGATION
+route to location,NAVIGATION
+location navigation,NAVIGATION
+take me to location,NAVIGATION
+add waypoint,NAVIGATION
+create waypoint,NAVIGATION
+set waypoint,NAVIGATION
+new waypoint,NAVIGATION
+mark waypoint,NAVIGATION
+reroute navigation,NAVIGATION
+change route,NAVIGATION
+update navigation,NAVIGATION
+recalculate route,NAVIGATION
+new route,NAVIGATION
+show my location,NAVIGATION
+where am i,NAVIGATION
+current location,NAVIGATION
+my position,NAVIGATION
+display location,NAVIGATION
+show navigation path,NAVIGATION
+display route,NAVIGATION
+show path,NAVIGATION
+navigation route,NAVIGATION
+current route,NAVIGATION
+navigate home,NAVIGATION
+go to base,NAVIGATION
+return to station,NAVIGATION
+route to habitat,NAVIGATION
+take me home,NAVIGATION
